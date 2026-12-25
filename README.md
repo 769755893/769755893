@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @chengjie.wu
 
-- You can contact me with Email: cmpeace@yeah.net.
+- You can contact me with Email: 962855487@qq.com.
 
 <!---
 769755893/769755893 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
